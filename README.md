@@ -21,7 +21,7 @@ https://the-internet.herokuapp.com/
 4. File Upload
 
 ## Test Results
-- Total Tests: 17
+- Total Tests: 16
 - Failures: 0
 - Errors: 0
 - Skipped: 0
